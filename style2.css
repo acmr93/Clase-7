@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: aquamarine;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+footer{
+    background-color:darkcyan
+}
+
+nav{
+    justify-content:space-between;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 20px;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+li{
+    margin: 5px;
+    padding: 5px;
+}
+
+a{
+    text-decoration: none;
+    color:blueviolet;
+}
+
+a:hover{
+    color:hotpink
+}
+
+.reviews{
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: 1fr 1fr 1fr 1fr; 
+    gap: 20px;
+    border: 1px solid black;
+    padding: 20px;
+}
+
+/* Tablets*/
+@media (max-width: 600px) {
+    .reviews {
+    grid-template-columns: 1fr;
+    }
+}
+
+/* Tablets*/
+@media (min-width: 600px) {
+    .reviews {
+    grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Laptops y monitores medianos */
+@media (min-width: 992px) {
+    .reviews {
+    grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 1200px) {
+    .reviews {
+    grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.card{
+    border:#333 solid 1px;
+    padding: 20px;
+}
+
+.img-user{
+    border-radius: 100%;
+    border: #333 solid 1px;
+}
+
+.names{
+    color:midnightblue;
+    font-size: 15px;
+}
+
+.review{
+    color: darkslategray;
+    font-size: 12px;
+
+}
+
+article{
+    display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.descripcion{
+    color: darkslategray;
+    font-size: 12px;
+} 
+
+.btn {
+    background: #3498db;
+    color: wheat;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
